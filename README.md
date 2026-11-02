@@ -46,8 +46,12 @@ rodapé. O site não expõe o repositório de código-fonte.
 ## Telas do aplicativo
 
 As imagens em `assets/telas/` são capturas reais do aplicativo, feitas com um banco
-de demonstração isolado (nenhum dado de usuário é tocado). O script vive no
-diretório do aplicativo (irmão deste):
+de demonstração isolado (nenhum dado de usuário é tocado). São **26 capturas**:
+as telas do livro, a ficha do personagem, a curva por livro, o detalhe inline do
+elenco com a aba Eventos, o quadro de capítulos, os gráficos e as três prévias de
+tema. As miniaturas de `mini/` têm 1200px de largura e são usadas na galeria; a
+versão cheia alimenta o lightbox. O script vive no diretório do aplicativo
+(irmão deste):
 
 ```powershell
 cd ../talecraft-app

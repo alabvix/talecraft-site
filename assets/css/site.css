@@ -725,10 +725,16 @@ strong { font-weight: 600; color: var(--ink); }
 .tela--larga .tela__quadro img { aspect-ratio: 16 / 9; }
 .tela--faixa { grid-column: span 2; }
 .tela--faixa .tela__quadro img {
-  aspect-ratio: 1941 / 792;
+  aspect-ratio: 1941 / 779;
   object-fit: contain;
   object-position: center;
   background: var(--bg-alt);
+}
+.tela--faixa-detalhe .tela__quadro img {
+  aspect-ratio: 2004 / 680;
+}
+.tela--faixa-painel .tela__quadro img {
+  aspect-ratio: 1989 / 843;
 }
 
 /* 11. Temas do aplicativo ---------------------------------------------- */

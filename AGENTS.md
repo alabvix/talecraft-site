@@ -8,12 +8,15 @@ convenções e armadilhas para quem continuar o trabalho.
 - Página única (`index.html`), `404.html`, `robots.txt`, `.nojekyll`, README.
 - Tema "Manuscrito" em `assets/css/site.css` (papel `#efe7d9`, tinta `#2b2620`,
   roxo `#6a3fbf`, cobre `#a34f2b`).
-- 22 capturas publicadas em `assets/telas/` (2400×1500, exceto
-  `capitulo-personagens.jpg`, recortada em 1941×792, e `arvore-familiar.jpg`, em
-  691×845). Miniaturas de 1200px em `assets/telas/mini/` (todas menos a árvore
-  familiar). A galeria usa 18 telas; as três prévias de tema ficam em `#temas` e
-  a árvore familiar em `#relacoes`. Os recursos do RF014–RF016 (elenco do livro,
-  capítulos e gráficos) já estão incorporados à página.
+- 26 capturas publicadas em `assets/telas/` (2400×1500, exceto
+  `capitulo-personagens.jpg` em 1941×779, `detalhe-personagem-livro.jpg` em
+  2004×680, `ficha-curva-livro.jpg` em 1328×799, `painel-livro-grafico.jpg` em
+  1989×843 e `arvore-familiar.jpg` em 696×845). Miniaturas de 1200px em
+  `assets/telas/mini/` (todas menos a árvore familiar). A galeria usa 22 telas;
+  as três prévias de tema ficam em `#temas` e a árvore familiar em `#relacoes`.
+  As capturas de 02/11/2026 incluem o gráfico no Painel do Livro, a curva por
+  livro na ficha, o elenco do livro com capítulos por personagem e o detalhe
+  inline com a aba Eventos.
 - Publicação via `.github/workflows/pages.yml` (GitHub Actions → Pages).
 - **Repositório público** (GitHub Pages no plano gratuito exige source público).
   O app continua privado; a release de teste fica no repositório separado
@@ -82,9 +85,11 @@ As imagens são gravadas em `../talecraft-site/assets/telas/`. Depois regere
 
 ## Próximos passos (30/10/2026)
 
-1. **Revisar as capturas no navegador:** o agente não vê imagens; confira as 18
-   telas da galeria e as três prévias de tema com o app aberto ao lado, em
-   ~1600px, ~900px e ~420px (o recorte `capitulo-personagens` vira faixa).
+1. **Revisar as capturas no navegador:** o agente não vê imagens; confira as 22
+   telas da galeria (incluindo `painel-livro-grafico`, `ficha-curva-livro`,
+   `personagens-livro` e `detalhe-personagem-livro`) e as três prévias de tema com
+   o app aberto ao lado, em ~1600px, ~900px e ~420px (o recorte
+   `capitulo-personagens` vira faixa).
 2. **Decidir o link da release:** o site hoje não divulga código nem releases.
    Se for divulgar, usar
    <https://github.com/alabvix/talecraft-releases/releases/tag/v0.1.0>.
@@ -93,4 +98,5 @@ As imagens são gravadas em `../talecraft-site/assets/telas/`. Depois regere
    privado.
 4. **Acompanhar o app:** quando chegarem a associação livro–mundo e a exportação
    do livro, atualizar `#recursos`, `#roadmap` e as capturas correspondentes.
-5. Último commit: **`804f7bd`**.
+5. Último commit: ver `git log` — esta atualização é a que trouxe as capturas e
+   os textos de 02/11/2026.

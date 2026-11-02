@@ -245,10 +245,12 @@
             <h3>Personagens</h3>
             <p>
               Ficha completa com retrato, personalidade, forças, fraquezas e biografia.
-              No livro, o mesmo personagem ganha papel, resumo do papel e títulos
-              próprios.
+              No livro, o elenco aparece em cartões ou lista paginada, com a quantidade
+              e os números dos capítulos em que cada um aparece. O detalhe abre abaixo
+              da grade, em quatro abas: dados globais, personagem no livro, gráfico de
+              evolução e eventos.
             </p>
-            <span class="recurso__detalhe">Ficha global · elenco por livro · 13 papéis</span>
+            <span class="recurso__detalhe">Ficha global · elenco paginado · 4 abas</span>
           </article>
 
           <article class="recurso" style="--tom: var(--green)">
@@ -294,10 +296,11 @@
             <h3>Capítulos</h3>
             <p>
               Esboço, Rascunho, Revisão e Finalizado num quadro de colunas. Crie, arraste
-              e edite cada capítulo, com Punch, K.O, tipo e o evento de cada personagem
-              do elenco.
+              e edite cada capítulo em duas abas, com Punch, K.O, tipo e a ajuda de
+              Ação/Suspensão; o elenco entra em cena com retrato, papel, Evento, Tipo de
+              Evento e Motivo.
             </p>
-            <span class="recurso__detalhe">Quadro de status · Punch e K.O · arco</span>
+            <span class="recurso__detalhe">Quadro de status · duas abas · arco do elenco</span>
           </article>
 
           <article class="recurso" style="--tom: var(--green)">
@@ -307,10 +310,11 @@
             <h3>Gráficos</h3>
             <p>
               A curva de progressão por capítulo e a evolução de cada personagem, com
-              Ascensão, Declínio, Apogeu e Queda. Somente leitura, direto do que já foi
-              cadastrado.
+              Ascensão, Declínio, Apogeu e Queda. A curva também aparece no Painel do
+              Livro, e a evolução pode ser consultada na ficha global, por livro, e na
+              aba Gráfico de Evolução do elenco. Somente leitura.
             </p>
-            <span class="recurso__detalhe">Progressão · arcos · somente leitura</span>
+            <span class="recurso__detalhe">Progressão · arcos · Painel e ficha</span>
           </article>
 
           <article class="recurso" style="--tom: var(--accent-claro)">
@@ -332,7 +336,9 @@
             <h3>O ritmo do livro, visto de cima.</h3>
             <p>
               Os capítulos alimentam dois gráficos para conferir o ritmo da história
-              antes de escrever a próxima cena. É leitura pura: o TaleCraft calcula a
+              antes de escrever a próxima cena. A curva fica também no Painel do Livro,
+              e a evolução pode ser vista na ficha do personagem, livro a livro, e na
+              aba Gráfico de Evolução do elenco. É leitura pura: o TaleCraft calcula a
               partir do que já foi cadastrado.
             </p>
           </div>
@@ -349,7 +355,8 @@
               <p>
                 Ação soma um degrau à curva; Suspensão mantém a linha. O contraste
                 capítulo a capítulo mostra cenas paradas demais ou reviravoltas
-                empilhadas.
+                empilhadas. O mesmo painel aparece no Painel do Livro, sem precisar
+                abrir a seção Gráficos.
               </p>
             </article>
 
@@ -364,7 +371,9 @@
               <p>
                 Um gráfico por personagem, com Ascensão, Declínio, Apogeu e Queda. A
                 linha só continua nos capítulos em que o personagem aparece; o
-                protagonista vem primeiro.
+                protagonista vem primeiro. Na ficha global, escolha o livro para ver o
+                arco; no detalhe do personagem do livro, a aba Gráfico de Evolução
+                mostra a mesma leitura.
               </p>
             </article>
           </div>
@@ -453,14 +462,29 @@
             <button class="tela__quadro" type="button"
                     data-cheia="assets/telas/painel-do-livro.jpg"
                     data-titulo="Painel do Livro"
-                    data-legenda="O painel reúne as etapas do projeto, os dados principais e os atalhos para cada seção do livro.">
+                    data-legenda="O painel reúne as etapas do projeto, os dados principais, os atalhos para cada seção e a curva de progressão do livro.">
               <img src="assets/telas/mini/painel-do-livro.jpg" width="1200" height="750"
-                   alt="Painel do livro A Órbita Silenciosa, com etapas e seções" loading="lazy" decoding="async">
+                   alt="Painel do livro A Órbita Silenciosa, com etapas, seções e a curva de progressão" loading="lazy" decoding="async">
               <span class="tela__zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg></span>
             </button>
             <figcaption>
               <b>Painel do Livro</b>
-              O estado do projeto, as etapas e os atalhos para cada seção.
+              O estado do projeto, as etapas e a curva de progressão.
+            </figcaption>
+          </figure>
+
+          <figure class="tela tela--faixa tela--faixa-painel">
+            <button class="tela__quadro" type="button"
+                    data-cheia="assets/telas/painel-livro-grafico.jpg"
+                    data-titulo="Curva no Painel do Livro"
+                    data-legenda="A curva de progressão por capítulo também aparece no Painel do Livro, abaixo dos módulos, com o mesmo cálculo da seção Gráficos.">
+              <img src="assets/telas/mini/painel-livro-grafico.jpg" width="1200" height="509"
+                   alt="Painel da curva de progressão por capítulo dentro do Painel do Livro" loading="lazy" decoding="async">
+              <span class="tela__zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg></span>
+            </button>
+            <figcaption>
+              <b>Curva no Painel do Livro</b>
+              A mesma progressão da seção Gráficos, sem sair do painel.
             </figcaption>
           </figure>
 
@@ -551,6 +575,51 @@
             <figcaption>
               <b>Ficha de personagem</b>
               Retrato, personalidade, forças, fraquezas e biografia.
+            </figcaption>
+          </figure>
+
+          <figure class="tela">
+            <button class="tela__quadro" type="button"
+                    data-cheia="assets/telas/ficha-curva-livro.jpg"
+                    data-titulo="Curva de arco por livro"
+                    data-legenda="Na ficha do personagem, escolha o livro vinculado e veja a evolução dele naquele livro — com a linha interrompida nos capítulos em que não aparece.">
+              <img src="assets/telas/mini/ficha-curva-livro.jpg" width="1200" height="722"
+                   alt="Curva de evolução de Iara Vasquez no livro escolhido, dentro da ficha do personagem" loading="lazy" decoding="async">
+              <span class="tela__zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg></span>
+            </button>
+            <figcaption>
+              <b>Curva de arco por livro</b>
+              Escolha o livro e veja a evolução do personagem nele.
+            </figcaption>
+          </figure>
+
+          <figure class="tela">
+            <button class="tela__quadro" type="button"
+                    data-cheia="assets/telas/personagens-livro.jpg"
+                    data-titulo="Personagens do livro"
+                    data-legenda="O elenco do livro em cartões, com Qtd Capítulos e os números dos capítulos em que cada personagem aparece. O detalhe abre abaixo da grade.">
+              <img src="assets/telas/mini/personagens-livro.jpg" width="1200" height="750"
+                   alt="Elenco do livro em cartões, com quantidade e números dos capítulos de cada personagem" loading="lazy" decoding="async">
+              <span class="tela__zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg></span>
+            </button>
+            <figcaption>
+              <b>Personagens do livro</b>
+              O elenco com os capítulos de cada um e o detalhe abaixo da grade.
+            </figcaption>
+          </figure>
+
+          <figure class="tela tela--faixa tela--faixa-detalhe">
+            <button class="tela__quadro" type="button"
+                    data-cheia="assets/telas/detalhe-personagem-livro.jpg"
+                    data-titulo="Detalhe do personagem no livro"
+                    data-legenda="O detalhe inline com as abas Dados Globais do Personagem, Personagem no Livro, Gráfico de Evolução e Eventos — aqui com a tabela de capítulo, tipo do evento e motivo.">
+              <img src="assets/telas/mini/detalhe-personagem-livro.jpg" width="1200" height="407"
+                   alt="Detalhe do personagem no livro com as abas de dados globais, vínculo, gráfico e eventos" loading="lazy" decoding="async">
+              <span class="tela__zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg></span>
+            </button>
+            <figcaption>
+              <b>Detalhe do personagem no livro</b>
+              Dados globais, vínculo, gráfico de evolução e eventos do personagem.
             </figcaption>
           </figure>
 
@@ -648,14 +717,14 @@
             <button class="tela__quadro" type="button"
                     data-cheia="assets/telas/capitulo-edicao.jpg"
                     data-titulo="Painel do capítulo"
-                    data-legenda="A edição de O arquivo selado: Punch, K.O, tipo, motivo e o evento de cada personagem do elenco.">
+                    data-legenda="A edição de O arquivo selado em duas abas: Dados do Capítulo e Personagens do Capítulo, com a ajuda do Tipo, Punch, K.O e as legendas de Evento.">
               <img src="assets/telas/mini/capitulo-edicao.jpg" width="1200" height="750"
-                   alt="Painel de edição do capítulo O arquivo selado, com Punch, K.O e personagens" loading="lazy" decoding="async">
+                   alt="Painel de edição do capítulo O arquivo selado, com abas e campos de tipo, Punch e K.O" loading="lazy" decoding="async">
               <span class="tela__zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg></span>
             </button>
             <figcaption>
               <b>Painel do capítulo</b>
-              Punch, K.O, tipo e o evento de cada personagem do elenco.
+              Duas abas, ajuda do Tipo e o arco de cada personagem do elenco.
             </figcaption>
           </figure>
 
@@ -663,14 +732,14 @@
             <button class="tela__quadro" type="button"
                     data-cheia="assets/telas/capitulo-personagens.jpg"
                     data-titulo="Personagens do capítulo"
-                    data-legenda="O elenco do capítulo com Evento, Tipo de Evento e Motivo — Ponto de Virada leva a Apogeu ou Queda.">
-              <img src="assets/telas/mini/capitulo-personagens.jpg" width="1200" height="490"
-                   alt="Elenco do capítulo com evento, tipo de evento e motivo de cada personagem" loading="lazy" decoding="async">
+                    data-legenda="O elenco do capítulo com retrato, Nome - Papel, Evento, Tipo de Evento e Motivo — Ponto de Virada leva a Apogeu ou Queda.">
+              <img src="assets/telas/mini/capitulo-personagens.jpg" width="1200" height="482"
+                   alt="Elenco do capítulo com retrato, papel, evento, tipo de evento e motivo de cada personagem" loading="lazy" decoding="async">
               <span class="tela__zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg></span>
             </button>
             <figcaption>
               <b>Personagens do capítulo</b>
-              O elenco do livro entra em cena com Evento, Tipo e Motivo — o que alimenta os gráficos.
+              Retrato, papel, Evento, Tipo e Motivo — o que alimenta os gráficos.
             </figcaption>
           </figure>
 
@@ -832,8 +901,9 @@
             <h3 style="color:#f8f3e9; font-size:1.5rem">Alpha</h3>
             <p>
               A base do aplicativo está funcionando: biblioteca, dados do livro,
-              personagens, relações, mundos, facções, capítulos, gráficos e temas. O
-              próximo passo é ligar cada livro ao seu mundo e abrir a exportação.
+              personagens, relações, mundos, facções, capítulos, gráficos no Painel e na
+              ficha, eventos do personagem e temas. O próximo passo é ligar cada livro
+              ao seu mundo e abrir a exportação.
             </p>
             <ul>
               <li>Meus Livros</li>
