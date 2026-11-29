@@ -1340,6 +1340,38 @@ body.sem-rolagem { overflow: hidden; }
   font-size: 12.8px !important;
 }
 
+.baixar-ajuda {
+  margin-top: 22px;
+}
+
+.baixar-ajuda .baixar-passos {
+  margin-top: 18px;
+}
+
+.baixar-ajuda .baixar-dica {
+  margin-top: 20px !important;
+}
+
+.baixar-comando {
+  margin: 10px 0 0;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #2b2620;
+  border: 1px solid rgba(248, 243, 233, .12);
+  overflow-x: auto;
+}
+
+.baixar-comando code {
+  display: block;
+  min-width: max-content;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #efe7d9;
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+
 .baixar-hash {
   padding: 18px 20px;
   border-radius: 10px;

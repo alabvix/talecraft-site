@@ -51,6 +51,34 @@ A newsletter oficial (<https://talecraftapp.substack.com/>) continua no rodapé 
 na página de download, mas o CTA principal do site passou a ser o download. O site
 não expõe o repositório de código-fonte do aplicativo.
 
+## Se o Windows bloquear o instalador
+
+Como o instalador ainda não tem assinatura digital, o Windows pode exibir
+**“Não é possível abrir estes arquivos”** ou **“O Windows protegeu o computador”**
+ao abrir o `.exe`. Isso não é uma detecção de vírus: é o bloqueio de arquivos
+baixados da internet. A página `download.html` tem o passo a passo no bloco
+**“Se o Windows bloquear o instalador”**. Resumo:
+
+1. Clique com o botão direito no instalador → **Propriedades** → aba **Geral** →
+   marque **Desbloquear** em “Segurança: este arquivo veio de outro computador” →
+   **Aplicar** → **OK**.
+2. Se o checkbox não aparecer, use o PowerShell:
+
+   ```powershell
+   cd $env:USERPROFILE\Downloads
+   Unblock-File .\TaleCraft_0.3.0_x64-setup.exe
+   .\TaleCraft_0.3.0_x64-setup.exe
+   ```
+
+3. Se continuar bloqueado, rode `inetcpl.cpl` e ajuste
+   **Segurança → Internet → Nível personalizado → “Iniciar aplicativos e arquivos
+   não seguros”** para **Avisar**. Confira também o **Smart App Control** em
+   **Segurança do Windows → Controle de aplicativo e navegador**.
+4. Em máquina gerenciada por empresa/escola, a política pode vir do domínio; peça
+   ao administrador para liberar o instalador.
+
+Antes de executar, confira o tamanho e o SHA-256 com o `SHA256SUMS.txt`.
+
 ## Telas do aplicativo
 
 As imagens em `assets/telas/` são capturas reais do aplicativo, feitas com um banco

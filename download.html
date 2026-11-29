@@ -200,6 +200,67 @@
             </p>
           </article>
         </div>
+
+        <article class="baixar-bloco baixar-ajuda" id="bloqueio">
+          <h3>Se o Windows bloquear o instalador</h3>
+          <p>
+            Ao abrir o arquivo, o Windows pode mostrar
+            <strong>“Não é possível abrir estes arquivos”</strong> ou
+            <strong>“O Windows protegeu o computador”</strong>. Não é uma detecção
+            de vírus: o instalador ainda não tem assinatura digital e o Windows
+            marca arquivos baixados da internet. Dá para liberar localmente:
+          </p>
+          <ol class="baixar-passos">
+            <li>
+              <span class="baixar-passos__numero">1</span>
+              <div>
+                <strong>Desbloqueie pelo Explorer.</strong>
+                Clique com o botão direito no instalador, abra
+                <strong>Propriedades</strong>, vá em <strong>Geral</strong> e marque
+                <strong>Desbloquear</strong> no rodapé, em “Segurança: este arquivo
+                veio de outro computador”. Clique em <strong>Aplicar</strong> e
+                <strong>OK</strong>.
+              </div>
+            </li>
+            <li>
+              <span class="baixar-passos__numero">2</span>
+              <div>
+                <strong>Se o checkbox não aparecer, use o PowerShell.</strong>
+                Rode os comandos abaixo na pasta do download:
+                <pre class="baixar-comando"><code>cd $env:USERPROFILE\Downloads
+Unblock-File .\TaleCraft_0.3.0_x64-setup.exe
+.\TaleCraft_0.3.0_x64-setup.exe</code></pre>
+                O <code>.\</code> executa o instalador direto, sem passar pelo
+                Shell do Explorer.
+              </div>
+            </li>
+            <li>
+              <span class="baixar-passos__numero">3</span>
+              <div>
+                <strong>Se continuar bloqueado, ajuste a política da Internet.</strong>
+                Rode <code>inetcpl.cpl</code>, abra
+                <strong>Segurança → Internet → Nível personalizado</strong> e coloque
+                <strong>“Iniciar aplicativos e arquivos não seguros”</strong> em
+                <strong>Avisar</strong>. Confirme em <strong>OK</strong>. Também vale
+                conferir o <strong>Smart App Control</strong> em
+                <strong>Segurança do Windows → Controle de aplicativo e navegador</strong>.
+              </div>
+            </li>
+            <li>
+              <span class="baixar-passos__numero">4</span>
+              <div>
+                <strong>Máquina da empresa ou escola?</strong>
+                A política pode vir do domínio. Nesse caso, peça ao administrador
+                para liberar o instalador ou o domínio do site.
+              </div>
+            </li>
+          </ol>
+          <p class="baixar-dica">
+            Antes de executar, confira o tamanho e o
+            <a href="#integridade">SHA-256 do arquivo</a>. A solução definitiva é
+            assinar digitalmente o instalador; isso está no roadmap.
+          </p>
+        </article>
       </div>
     </section>
 
