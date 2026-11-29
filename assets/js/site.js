@@ -65,7 +65,7 @@
   /* 3. Revelação no scroll --------------------------------------------- */
 
   const alvos = document.querySelectorAll(
-    ".cabecalho-secao, .cartao-lista, .recurso, .relacoes > div, .relacoes__midia, .tela, .tema, .stack__item, .entrega, .proximo, .download"
+    ".cabecalho-secao, .cartao-lista, .recurso, .relacoes > div, .relacoes__midia, .tela, .tema, .stack__item, .entrega, .proximo, .download, .baixar-cartao, .baixar-bloco, .baixar-hash, .baixar-plataformas > div"
   );
 
   if ("IntersectionObserver" in window && !movimentoReduzido.matches) {
