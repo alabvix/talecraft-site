@@ -32,6 +32,13 @@ jobs:
         with:
           path: .
 
+      # O deploy-pages consulta o artefato logo depois do upload. Em runs
+      # recentes o metadado ainda não estava visível e a publicação falhava
+      # com "No artifacts named github-pages were found". A pausa dá tempo
+      # para o artefato aparecer na API do Actions.
+      - name: Aguardar o artefato
+        run: sleep 15
+
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4
