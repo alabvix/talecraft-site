@@ -99,11 +99,12 @@ sha256sum TaleCraft_0.4.0_amd64.deb
 ## Telas do aplicativo
 
 As imagens em `assets/telas/` são capturas reais do aplicativo, feitas com um banco
-de demonstração isolado (nenhum dado de usuário é tocado). São **33 capturas**:
+de demonstração isolado (nenhum dado de usuário é tocado). São **35 capturas**:
 as telas do livro, a ficha do personagem, a curva por livro, o detalhe inline do
 elenco com a aba Eventos, o quadro de capítulos, os mapas por escala, o editor de
-mapa de cidade e de prédio, os mapas dentro do livro, o editor de texto normal e
-maximizado, as configurações, os gráficos e as três prévias de tema. As miniaturas
+mapa de cidade, de prédio e do Sistema Planetário nos fundos Negro e Branco, os
+mapas dentro do livro, o editor de texto normal e maximizado, as configurações,
+os gráficos e as três prévias de tema. As miniaturas
 de `mini/` têm 1200px de largura e são usadas na galeria; a versão cheia alimenta
 o lightbox. O script vive no diretório do aplicativo (irmão deste):
 

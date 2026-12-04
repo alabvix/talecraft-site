@@ -10,17 +10,20 @@ convenções e armadilhas para quem continuar o trabalho.
 - Tema "Manuscrito" em `assets/css/site.css` (papel `#efe7d9`, tinta `#2b2620`,
   roxo `#6a3fbf`, cobre `#a34f2b`). A seção 22 do CSS é exclusiva da página de
   download.
-- **33 capturas** em `assets/telas/` (2400×1500, exceto
+- **35 capturas** em `assets/telas/` (2400×1500, exceto
   `capitulo-personagens.jpg` em 1941×779, `detalhe-personagem-livro.jpg` em
   2004×680, `ficha-curva-livro.jpg` em 1328×799, `painel-livro-grafico.jpg` em
   1989×843 e `arvore-familiar.jpg` em 696×845). Miniaturas de 1200px em
-  `assets/telas/mini/` (32, todas menos a árvore familiar). A galeria usa 29
+  `assets/telas/mini/` (34, todas menos a árvore familiar). A galeria usa 31
   telas; as três prévias de tema ficam em `#temas` e a árvore familiar em
   `#relacoes`.
 - As capturas de 29/11/2026 incluem os mapas por escala, o editor de cidade e o
   editor de prédio (cômodos e portas), a aba Mapas dentro do livro, o editor de
   texto normal e maximizado, as Configurações e a árvore de localidades. Todas
   as antigas foram regeradas com a interface de quatro abas e a topbar atual.
+- As capturas de 04/12/2026 incluem o **Sistema Planetário** em fundo Negro e
+  Branco, com a estrela central, órbitas, corpos celestes e o painel de
+  propriedades do corpo selecionado.
 - **Download 0.4.0:** `downloads/TaleCraft_0.4.0_x64-setup.exe` (NSIS, Windows
   10/11 x64), `downloads/TaleCraft_0.4.0_amd64.deb` (DEB, Linux amd64) e
   `downloads/SHA256SUMS.txt`. O botão do topo e o CTA principal da landing
@@ -110,10 +113,11 @@ O script grava 1200px de largura em JPEG q82 e ignora `arvore-familiar.jpg`.
 
 ---
 
-## Próximos passos (29/11/2026)
+## Próximos passos (04/12/2026)
 
-1. **Revisar as capturas no navegador:** o agente não vê imagens; confira as 29
-   telas da galeria, em especial `mapas-kepler`, `mapa-editor`, `mapa-predio`,
+1. **Revisar as capturas no navegador:** o agente não vê imagens; confira as 31
+   telas da galeria, em especial `mapas-kepler`, `mapa-editor`,
+   `mapa-sistema-planetario`, `mapa-sistema-planetario-branco`, `mapa-predio`,
    `mapas-livro`, `capitulo-escrita`, `capitulo-escrita-maximizada` e
    `configuracoes`, além das três prévias de tema. Veja em ~1600px, ~900px e
    ~420px (o recorte `capitulo-personagens` vira faixa).
@@ -127,4 +131,5 @@ O script grava 1200px de largura em JPEG q82 e ignora `arvore-familiar.jpg`.
 4. **Acompanhar o app:** quando chegarem a exportação do livro e o instalador de
    macOS, atualizar `#recursos`, `#roadmap`, `download.html` e as capturas.
 5. Último commit: ver `git log` — esta atualização trouxe a página de download,
-   os instaladores 0.4.0 para Windows e Linux e as capturas de mapas e escrita.
+   os instaladores 0.4.0 para Windows e Linux e as capturas do Sistema
+   Planetário, dos mapas e da escrita.
