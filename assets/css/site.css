@@ -1255,7 +1255,8 @@ body.sem-rolagem { overflow: hidden; }
   color: #a99d88;
 }
 
-.baixar-cartao .btn--primario { width: 100%; }
+.baixar-cartao .btn--primario,
+.baixar-cartao .btn--claro { width: 100%; }
 
 .baixar-cartao__nota {
   margin: 16px 0 0;

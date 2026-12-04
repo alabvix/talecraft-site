@@ -43,9 +43,10 @@ Depois abra <http://localhost:8080/>.
 ## Download
 
 A versão **0.4.0** está em `downloads/TaleCraft_0.4.0_x64-setup.exe` (NSIS,
-Windows 10/11 x64). A página `download.html` concentra o botão direto, os passos
-de instalação, o aviso do SmartScreen, os requisitos, as novidades e o SHA-256.
-O arquivo `downloads/SHA256SUMS.txt` acompanha o instalador.
+Windows 10/11 x64) e em `downloads/TaleCraft_0.4.0_amd64.deb` (DEB, Linux
+amd64). A página `download.html` concentra os botões diretos, os passos de
+instalação, o aviso do SmartScreen, os requisitos, as novidades e os SHA-256.
+O arquivo `downloads/SHA256SUMS.txt` acompanha os instaladores.
 
 A newsletter oficial (<https://talecraftapp.substack.com/>) continua no rodapé e
 na página de download, mas o CTA principal do site passou a ser o download. O site
@@ -78,6 +79,22 @@ baixados da internet. A página `download.html` tem o passo a passo no bloco
    ao administrador para liberar o instalador.
 
 Antes de executar, confira o tamanho e o SHA-256 com o `SHA256SUMS.txt`.
+
+## Linux
+
+O pacote `downloads/TaleCraft_0.4.0_amd64.deb` é destinado a distribuições
+baseadas em Debian/Ubuntu. Instale pelo gerenciador de pacotes ou pelo terminal:
+
+```bash
+sudo apt install ./TaleCraft_0.4.0_amd64.deb
+```
+
+O `apt` resolve as dependências do WebKitGTK quando necessário. Para conferir a
+integridade antes de instalar, rode:
+
+```bash
+sha256sum TaleCraft_0.4.0_amd64.deb
+```
 
 ## Telas do aplicativo
 

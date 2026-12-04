@@ -22,10 +22,11 @@ convenções e armadilhas para quem continuar o trabalho.
   texto normal e maximizado, as Configurações e a árvore de localidades. Todas
   as antigas foram regeradas com a interface de quatro abas e a topbar atual.
 - **Download 0.4.0:** `downloads/TaleCraft_0.4.0_x64-setup.exe` (NSIS, Windows
-  10/11 x64) e `downloads/SHA256SUMS.txt`. O botão do topo e o CTA principal da
-  landing apontam para `download.html`; a seção `#download` também oferece o
-  arquivo direto. O tamanho e o hash aparecem no `download.html` e no
-  `SHA256SUMS.txt` — atualize os dois ao trocar o instalador.
+  10/11 x64), `downloads/TaleCraft_0.4.0_amd64.deb` (DEB, Linux amd64) e
+  `downloads/SHA256SUMS.txt`. O botão do topo e o CTA principal da landing
+  apontam para `download.html`; a seção `#download` também oferece os arquivos
+  diretos. O tamanho e os hashes aparecem no `download.html` e no
+  `SHA256SUMS.txt` — atualize os dois ao trocar os instaladores.
 - Publicação via `.github/workflows/pages.yml` (GitHub Actions → Pages).
 - **Repositório público** (GitHub Pages no plano gratuito exige source público).
   O app continua privado. As notas das versões ficam no repositório separado
@@ -40,8 +41,8 @@ convenções e armadilhas para quem continuar o trabalho.
 
 - Servir a pasta por HTTP (`python -m http.server 8080`) e abrir no navegador.
 - Conferir que todos os `src`/`href` relativos existem, incluindo
-  `download.html`, `downloads/TaleCraft_0.4.0_x64-setup.exe` e
-  `downloads/SHA256SUMS.txt`.
+  `download.html`, `downloads/TaleCraft_0.4.0_x64-setup.exe`,
+  `downloads/TaleCraft_0.4.0_amd64.deb` e `downloads/SHA256SUMS.txt`.
 - Conferir que o hash do `SHA256SUMS.txt` bate com o instalador e com o bloco de
   integridade do `download.html`.
 - Conferir que não há `U+FFFD` (caractere de substituição) nos arquivos.
@@ -75,10 +76,11 @@ convenções e armadilhas para quem continuar o trabalho.
 - **Sem links para o código-fonte:** não adicione GitHub, issues ou o repositório
   do app à página. O instalador é um binário publicado em `downloads/`; a
   newsletter (<https://talecraftapp.substack.com/>) continua como acompanhamento.
-- **Instalador versionado:** o nome do arquivo carrega a versão
-  (`TaleCraft_0.4.0_x64-setup.exe`). Ao gerar uma build nova, troque o arquivo e
-  atualize todos os links do `index.html` e do `download.html`, o tamanho exibido,
-  o hash e o `SHA256SUMS.txt`. Não sobrescreva o arquivo antigo mantendo o nome.
+- **Instalador versionado:** o nome dos arquivos carrega a versão
+  (`TaleCraft_0.4.0_x64-setup.exe` e `TaleCraft_0.4.0_amd64.deb`). Ao gerar uma
+  build nova, troque os arquivos e atualize todos os links do `index.html` e do
+  `download.html`, os tamanhos exibidos, os hashes e o `SHA256SUMS.txt`. Não
+  sobrescreva um arquivo antigo mantendo o nome.
 - **Caminhos absolutos**: só a `404.html` usa `/talecraft-site/...` (para funcionar em
   URLs profundas do Pages). `index.html` e `download.html` apontam
   `canonical`/`og:*` para esse domínio. Se o repositório ou o domínio mudar,
@@ -115,13 +117,14 @@ O script grava 1200px de largura em JPEG q82 e ignora `arvore-familiar.jpg`.
    `mapas-livro`, `capitulo-escrita`, `capitulo-escrita-maximizada` e
    `configuracoes`, além das três prévias de tema. Veja em ~1600px, ~900px e
    ~420px (o recorte `capitulo-personagens` vira faixa).
-2. **Conferir o instalador:** rodar `TaleCraft_0.4.0_x64-setup.exe` em uma
-   máquina Windows limpa, confirmar a versão na splash/topbar e o aviso do
-   SmartScreen. O hash tem de bater com o `SHA256SUMS.txt`.
+2. **Conferir os instaladores:** rodar `TaleCraft_0.4.0_x64-setup.exe` em uma
+   máquina Windows limpa e instalar `TaleCraft_0.4.0_amd64.deb` em uma máquina
+   Linux baseada em Debian/Ubuntu; confirmar a versão na splash/topbar e o aviso
+   do SmartScreen no Windows. Os hashes têm de bater com o `SHA256SUMS.txt`.
 3. **Visibilidade do source:** manter o repositório público (GitHub Pages no
    plano gratuito) ou migrar para Cloudflare Pages/Netlify com repositório
    privado.
-4. **Acompanhar o app:** quando chegarem a exportação do livro e os instaladores
-   de Linux/macOS, atualizar `#recursos`, `#roadmap`, `download.html` e as capturas.
+4. **Acompanhar o app:** quando chegarem a exportação do livro e o instalador de
+   macOS, atualizar `#recursos`, `#roadmap`, `download.html` e as capturas.
 5. Último commit: ver `git log` — esta atualização trouxe a página de download,
-   o instalador 0.4.0 e as capturas de mapas e escrita.
+   os instaladores 0.4.0 para Windows e Linux e as capturas de mapas e escrita.
