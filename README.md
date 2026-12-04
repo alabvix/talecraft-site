@@ -42,7 +42,7 @@ Depois abra <http://localhost:8080/>.
 
 ## Download
 
-A versão **0.3.0** está em `downloads/TaleCraft_0.3.0_x64-setup.exe` (NSIS,
+A versão **0.4.0** está em `downloads/TaleCraft_0.4.0_x64-setup.exe` (NSIS,
 Windows 10/11 x64). A página `download.html` concentra o botão direto, os passos
 de instalação, o aviso do SmartScreen, os requisitos, as novidades e o SHA-256.
 O arquivo `downloads/SHA256SUMS.txt` acompanha o instalador.
@@ -66,8 +66,8 @@ baixados da internet. A página `download.html` tem o passo a passo no bloco
 
    ```powershell
    cd $env:USERPROFILE\Downloads
-   Unblock-File .\TaleCraft_0.3.0_x64-setup.exe
-   .\TaleCraft_0.3.0_x64-setup.exe
+   Unblock-File .\TaleCraft_0.4.0_x64-setup.exe
+   .\TaleCraft_0.4.0_x64-setup.exe
    ```
 
 3. Se continuar bloqueado, rode `inetcpl.cpl` e ajuste

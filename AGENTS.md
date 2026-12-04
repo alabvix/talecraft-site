@@ -21,7 +21,7 @@ convenções e armadilhas para quem continuar o trabalho.
   editor de prédio (cômodos e portas), a aba Mapas dentro do livro, o editor de
   texto normal e maximizado, as Configurações e a árvore de localidades. Todas
   as antigas foram regeradas com a interface de quatro abas e a topbar atual.
-- **Download 0.3.0:** `downloads/TaleCraft_0.3.0_x64-setup.exe` (NSIS, Windows
+- **Download 0.4.0:** `downloads/TaleCraft_0.4.0_x64-setup.exe` (NSIS, Windows
   10/11 x64) e `downloads/SHA256SUMS.txt`. O botão do topo e o CTA principal da
   landing apontam para `download.html`; a seção `#download` também oferece o
   arquivo direto. O tamanho e o hash aparecem no `download.html` e no
@@ -40,7 +40,7 @@ convenções e armadilhas para quem continuar o trabalho.
 
 - Servir a pasta por HTTP (`python -m http.server 8080`) e abrir no navegador.
 - Conferir que todos os `src`/`href` relativos existem, incluindo
-  `download.html`, `downloads/TaleCraft_0.3.0_x64-setup.exe` e
+  `download.html`, `downloads/TaleCraft_0.4.0_x64-setup.exe` e
   `downloads/SHA256SUMS.txt`.
 - Conferir que o hash do `SHA256SUMS.txt` bate com o instalador e com o bloco de
   integridade do `download.html`.
@@ -76,7 +76,7 @@ convenções e armadilhas para quem continuar o trabalho.
   do app à página. O instalador é um binário publicado em `downloads/`; a
   newsletter (<https://talecraftapp.substack.com/>) continua como acompanhamento.
 - **Instalador versionado:** o nome do arquivo carrega a versão
-  (`TaleCraft_0.3.0_x64-setup.exe`). Ao gerar uma build nova, troque o arquivo e
+  (`TaleCraft_0.4.0_x64-setup.exe`). Ao gerar uma build nova, troque o arquivo e
   atualize todos os links do `index.html` e do `download.html`, o tamanho exibido,
   o hash e o `SHA256SUMS.txt`. Não sobrescreva o arquivo antigo mantendo o nome.
 - **Caminhos absolutos**: só a `404.html` usa `/talecraft-site/...` (para funcionar em
@@ -115,7 +115,7 @@ O script grava 1200px de largura em JPEG q82 e ignora `arvore-familiar.jpg`.
    `mapas-livro`, `capitulo-escrita`, `capitulo-escrita-maximizada` e
    `configuracoes`, além das três prévias de tema. Veja em ~1600px, ~900px e
    ~420px (o recorte `capitulo-personagens` vira faixa).
-2. **Conferir o instalador:** rodar `TaleCraft_0.3.0_x64-setup.exe` em uma
+2. **Conferir o instalador:** rodar `TaleCraft_0.4.0_x64-setup.exe` em uma
    máquina Windows limpa, confirmar a versão na splash/topbar e o aviso do
    SmartScreen. O hash tem de bater com o `SHA256SUMS.txt`.
 3. **Visibilidade do source:** manter o repositório público (GitHub Pages no
@@ -124,4 +124,4 @@ O script grava 1200px de largura em JPEG q82 e ignora `arvore-familiar.jpg`.
 4. **Acompanhar o app:** quando chegarem a exportação do livro e os instaladores
    de Linux/macOS, atualizar `#recursos`, `#roadmap`, `download.html` e as capturas.
 5. Último commit: ver `git log` — esta atualização trouxe a página de download,
-   o instalador 0.3.0 e as capturas de mapas e escrita.
+   o instalador 0.4.0 e as capturas de mapas e escrita.
